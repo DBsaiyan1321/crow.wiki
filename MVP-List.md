@@ -1,5 +1,7 @@
 Crow is an application centered around art that allows users to publicly share their artwork that can viewed, liked, and commented on by other users. 
 
+# Make an accurate timeline for what I need to get done! 
+
 ### 1. Hosting on Heroku 
 
 ### 2. User Authentication (4-27-30, 2 days) 
