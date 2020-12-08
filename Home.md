@@ -10,6 +10,16 @@ Welcome to the Crow wiki!
 * [Frontend Routes and Components]()
 * [Backend Routes]()
 
+### Technologies:
+- Ruby 
+- Ruby on Rails 
+- React
+- React Hooks
+- Redux
+- PostgreSQL
+- SCSS
+- Google Books API or Goodreads API
+
 ### Learning Goals:
 - [ ] Ruby testing
 - [ ] React testing
