@@ -11,11 +11,11 @@ Welcome to the Crow wiki!
 * [Backend Routes]()
 
 ### Learning Goals:
-[]Ruby testing
-[]React testing
-[]TDD
-[]Grid and Flexbox for CSS
-[]SCSS
-[]Web performance
-[]Wireframes using Figma
-[]More...
+- [ ] Ruby testing
+- [ ] React testing
+- [ ] TDD
+- [ ] Grid and Flexbox for CSS
+- [ ] SCSS
+- [ ] Web performance
+- [ ] Wireframes using Figma
+- [ ] More...
