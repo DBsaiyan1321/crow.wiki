@@ -10,6 +10,8 @@ Welcome to the Crow wiki!
 * [Frontend Routes and Components]()
 * [Backend Routes]()
 
+Reference old projects for planning and development guidance.
+
 ### Technologies:
 - Ruby 
 - Ruby on Rails 
