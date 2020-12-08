@@ -9,3 +9,13 @@ Welcome to the Crow wiki!
 * [Sample State]()
 * [Frontend Routes and Components]()
 * [Backend Routes]()
+
+### What I want to learn:
+[] Ruby testing
+[] React testing
+[] TDD
+[] Grid and Flexbox for CSS
+[] SCSS
+[] Web performance
+[] Wireframes using Figma
+[] More...
