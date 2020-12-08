@@ -2,10 +2,11 @@ Crow is an application centered around art that allows users to publicly share t
 
 ### 1. Hosting on Heroku 
 
-### 2. User Authentication (4-27-30, 2 days) OAuth down the line
+### 2. User Authentication (4-27-30, 2 days) 
   * Users can sign up, sign in, log out
   * Users can use a demo login to try the site
   * Users can't use certain features without logging in (creating imaginations, likes, and comments)
+  * OAuth down the line
 
 ### 3. Posts (4-29-20, 2 days)
   * Logged in users can create imaginations
