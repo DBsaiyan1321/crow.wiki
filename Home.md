@@ -20,7 +20,7 @@ Reference old projects for planning and development guidance.
 - Redux
 - PostgreSQL
 - SCSS
-- Google Books API or Goodreads API
+- Google Books API
 
 ### Learning Goals:
 - [ ] Ruby testing
