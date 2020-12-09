@@ -1,57 +1,57 @@
+I have to think of clever names for my tables that fit the theme of the application. I also have to figure out a general theme and color scheme.
+
 ## `users`
 
 | Column Names       | Data Types           | Details  |
 | ------------- |:-------------:| -----:|
-| `id`      | integer | not null, primary key |
-| `username`      | string      |   not null, indexed, unique |
-| `email`      | string      |   not null, indexed, unique |
-| `profile_pic_url`      | string      |    |
-| `password_digest`      | string      |   not null |
-| `session_token`      | string      |   not null, indexed, unique |
-| `create_at`      | datetime      |   not null |
-| `updated_at`      | datetime      |   not null |
+| `id`              | integer     | not null, primary key |
+| `username`        | string      | not null, indexed, unique |
+| `email`           | string      | not null, indexed, unique |
+| `password_digest` | string      | not null |
+| `session_token`   | string      | not null, indexed, unique |
+| `create_at`       | datetime    | not null |
+| `updated_at`      | datetime    | not null |
 
-## `imaginations (posts)`
-
-| Column Names       | Data Types           | Details  |
-| ------------- |:-------------:| -----:|
-| `id`      | integer | not null, primary key |
-| `title`      | string      |   not null, indexed |
-| `description`      | text      |   |
-| `artist_id` | integer      |    not null, indexed, foreign key |
-| `topic_id` | integer      |    not null, indexed, foreign key |
-| `create_at`      | datetime      |   not null |
-| `updated_at`      | datetime      |   not null |
-
-* `artist_id` references `users`
-* `topic_id` references `topics`
-
-## `likes/favorites/...`
+## `posts`
 
 | Column Names       | Data Types           | Details  |
 | ------------- |:-------------:| -----:|
-| `id`     | integer | not null, primary key |
-| `user_id`      | integer      |    not null, indexed, foreign key |
-| `imagination_id` | integer      |    not null, indexed, foreign key |
-| `create_at`      | datetime      |   not null |
-| `updated_at`      | datetime      |   not null |
+| `id`              | integer    | not null, primary key |
+| `title`           | string     | not null, indexed |
+| `description`     | text       |          |
+| `user_id`         | integer    | not null, indexed, foreign key |
+| `book_id (maybe)` | integer    | not null, indexed, foreign key |
+| `create_at`       | datetime   | not null |
+| `updated_at`      | datetime   | not null |
 
 * `user_id` references `users`
-* `imagination_id` references `imaginations (posts)`
 
-## `comments/...`
+## `friends`
 
 | Column Names       | Data Types           | Details  |
 | ------------- |:-------------:| -----:|
-| `id`     | integer | not null, primary key |
-| `body`     | string | not null |
-| `user_id`      | integer      |    not null, indexed, foreign key |
-| `imagination_id` | integer      |    not null, indexed, foreign key |
-| `create_at`      | datetime      |   not null |
-| `updated_at`      | datetime      |   not null |
+| `id`          | integer   | not null, primary key |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `friend_id`   | integer   | not null, indexed, foreign key |
+| `create_at`   | datetime  | not null |
+| `updated_at`  | datetime  | not null |
 
 * `user_id` references `users`
-* `imagination_id` references `imaginations (posts)`
+* `friend_id` references `users`
+
+## `reviews`
+
+| Column Names       | Data Types           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`          | integer  | not null, primary key |
+| `body`        | string   | not null |
+| `user_id`     | integer  | not null, indexed, foreign key |
+| `post_id`     | integer  | not null, indexed, foreign key |
+| `create_at`   | datetime | not null |
+| `updated_at`  | datetime | not null |
+
+* `user_id` references `users`
+* `post_id` references `posts`
 
 ## `topics/categories/...`
 
