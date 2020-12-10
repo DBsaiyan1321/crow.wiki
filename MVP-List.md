@@ -13,7 +13,8 @@ Crow is an application centered around art that allows users to publicly share t
 
 ### 3. Search (12-12-20, 2 days) <3
   * Users can search for other users 
-  * Users can search for books that contain specific keywords 
+  * Users can search for books that contain specific keywords or fit in a genre
+  * This feature has a lot of room for expansion, like giving profiles that recommend this book, posts centered around a certain book, etc.
 
 ### 4. Posts (12-14-20, 2 days) <3
   * Logged in users can create posts
