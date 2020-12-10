@@ -1,3 +1,5 @@
+Finish this after you make the wireframes in Figma. It will be much easier. 
+
 ## Frontend Routes 
 
 Our components are organized as follows: 
